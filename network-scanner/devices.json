@@ -1,0 +1,74 @@
+{
+  "cc:2d:21:46:76:10": {
+    "ip": "192.168.0.1",
+    "mac": "cc:2d:21:46:76:10",
+    "hostname": "?",
+    "tipo": "Unknown",
+    "ssh_available": false,
+    "first_seen": "2025-10-19T13:15:47.190009",
+    "last_seen": "2025-10-19T13:16:01.354522"
+  },
+  "80:47:86:77:58:f8": {
+    "ip": "192.168.0.100",
+    "mac": "80:47:86:77:58:f8",
+    "hostname": "?",
+    "tipo": "Unknown",
+    "ssh_available": false,
+    "first_seen": "2025-10-19T13:15:47.193769",
+    "last_seen": "2025-10-19T13:16:01.360946"
+  },
+  "54:60:9:74:b6:d0": {
+    "ip": "192.168.0.101",
+    "mac": "54:60:9:74:b6:d0",
+    "hostname": "?",
+    "tipo": "Unknown",
+    "ssh_available": false,
+    "first_seen": "2025-10-19T13:15:47.196789",
+    "last_seen": "2025-10-19T13:16:01.374042"
+  },
+  "ff:ff:ff:ff:ff:ff": {
+    "ip": "192.168.1.255",
+    "mac": "ff:ff:ff:ff:ff:ff",
+    "hostname": "?",
+    "tipo": "Broadcast",
+    "ssh_available": false,
+    "first_seen": "2025-10-19T13:15:47.196905",
+    "last_seen": "2025-10-20T19:07:49.238494"
+  },
+  "1:0:5e:0:0:fb": {
+    "ip": "224.0.0.251",
+    "mac": "1:0:5e:0:0:fb",
+    "hostname": "mdns.mcast.net",
+    "tipo": "Unknown",
+    "ssh_available": false,
+    "first_seen": "2025-10-19T13:15:47.196916",
+    "last_seen": "2025-10-20T19:07:49.238515"
+  },
+  "1:0:5e:7f:ff:fa": {
+    "ip": "239.255.255.250",
+    "mac": "1:0:5e:7f:ff:fa",
+    "hostname": "?",
+    "tipo": "Unknown",
+    "ssh_available": false,
+    "first_seen": "2025-10-19T13:15:47.196923",
+    "last_seen": "2025-10-20T19:07:49.238529"
+  },
+  "d8:a0:e8:22:84:4e": {
+    "ip": "192.168.1.1",
+    "mac": "d8:a0:e8:22:84:4e",
+    "hostname": "192.168.1.1",
+    "tipo": "Router/Gateway",
+    "ssh_available": false,
+    "first_seen": "2025-10-20T19:07:49.196156",
+    "last_seen": "2025-10-20T19:07:49.196258"
+  },
+  "ac:f1:8:c9:4:48": {
+    "ip": "192.168.1.4",
+    "mac": "ac:f1:8:c9:4:48",
+    "hostname": "192.168.1.4",
+    "tipo": "Unknown",
+    "ssh_available": false,
+    "first_seen": "2025-10-20T19:07:49.238291",
+    "last_seen": "2025-10-20T19:07:49.238309"
+  }
+}

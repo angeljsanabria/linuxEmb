@@ -1,0 +1,333 @@
+# Network Scanner - .gitignore
+# Proyecto: Desarrollador Linux Embebido Profesional
+
+# ===========================================
+# ARCHIVOS SENSIBLES - NUNCA SUBIR
+# ===========================================
+
+# Claves SSH privadas
+*.pem
+*.key
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+
+# Certificados y claves
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# Archivos de configuración con credenciales
+config.local.yaml
+config.production.yaml
+secrets.yaml
+.env
+.env.local
+.env.production
+
+# Bases de datos con datos sensibles
+device_db.json
+device_db.local.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs que pueden contener información sensible
+*.log
+logs/
+log/
+
+# ===========================================
+# PYTHON - ARCHIVOS TEMPORALES
+# ===========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ===========================================
+# SISTEMA OPERATIVO
+# ===========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# EDITORES E IDEs
+# ===========================================
+
+# VSCode / Cursor
+.vscode/
+.cursor/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===========================================
+# PROYECTO ESPECÍFICO - NETWORK SCANNER
+# ===========================================
+
+# Archivos de escaneo temporales
+scan_results/
+scan_output/
+*.scan
+
+# Archivos de backup
+*.bak
+*.backup
+*.old
+
+# Archivos de configuración local
+config.local.*
+settings.local.*
+
+# Archivos de test con datos reales
+test_data/
+test_devices.json
+test_scan.json
+
+# Archivos de deployment
+deploy/
+deployment/
+
+# Archivos de documentación generada
+docs/build/
+docs/_build/
+
+# ===========================================
+# HARDWARE EMBEBIDO
+# ===========================================
+
+# Imágenes de SD card
+*.img
+*.iso
+
+# Archivos de configuración de dispositivos
+device_configs/
+rpi_configs/
+
+# Logs de dispositivos
+device_logs/
+rpi_logs/
+
+# ===========================================
+# RED Y SEGURIDAD
+# ===========================================
+
+# Archivos de captura de red
+*.pcap
+*.cap
+*.dump
+
+# Archivos de firewall
+firewall_rules/
+iptables_rules/
+
+# Archivos de certificados de dispositivos
+device_certs/
+client_certs/
+
+# ===========================================
+# NOTAS Y TEMPORALES
+# ===========================================
+
+# Archivos de notas personales
+NOTAS.txt
+TODO.txt
+notes/
+todos/
+
+# Archivos temporales de desarrollo
+temp/
+tmp/
+scratch/
+
+# Archivos de prueba
+test_*
+*_test.*
+playground/
+experiments/

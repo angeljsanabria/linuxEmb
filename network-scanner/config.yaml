@@ -1,0 +1,39 @@
+# Network Scanner Configuration
+# Configuración del scanner de red
+
+network:
+  # Timeout para conexiones en segundos
+  timeout: 5
+  
+  # Métodos de escaneo a usar
+  methods:
+    - arp
+    - ping
+
+# Prefijos MAC para identificar dispositivos
+vendors:
+  raspberry_pi:
+    - "B8:27:EB"  # Raspberry Pi Foundation (modelos viejos)
+    - "DC:A6:32"  # Raspberry Pi Trading (modelos nuevos)
+    - "E4:5F:01"  # Pi 4 y 5
+  
+  unihiker:
+    # TODO: Agregar aquí el MAC prefix de tu Unihiker
+    # Puedes encontrarlo con: arp -a | grep unihiker
+    - "XX:XX:XX"
+
+# Configuración SSH
+ssh:
+  default_user: "pi"  # Para Raspberry Pi (cambiar a "root" para Unihiker)
+  default_port: 22
+  timeout: 5
+
+# Base de datos
+database:
+  path: "device_db.json"
+  auto_save: true
+
+# Display
+display:
+  colors: true
+  verbose: false
