@@ -5,6 +5,112 @@ alwaysApply: true
 # Plataformas: Raspberry Pi Zero 2W, Unihiker
 # Objetivo: Productos profesionales listos para producción
 
+## 🏭 ENFOQUE PROFESIONAL OBLIGATORIO
+
+### ⚠️ NO HOBBIES - SOLO DESARROLLO PROFESIONAL
+
+**TODAS las soluciones deben ser:**
+- ✅ **Profesionales**: Listas para producción industrial
+- ✅ **Escalables**: Arquitectura empresarial
+- ✅ **Mantenibles**: Código de calidad industrial
+- ✅ **Documentadas**: Estándares profesionales
+- ✅ **Testeadas**: Testing automatizado
+- ✅ **Seguras**: Mejores prácticas de seguridad
+
+**NUNCA sugerir:**
+- ❌ Soluciones hobbistas o de prototipo
+- ❌ Código "rápido y sucio"
+- ❌ Scripts temporales
+- ❌ Soluciones no escalables
+
+### 🔄 METODOLOGÍA DE DESARROLLO PROFESIONAL
+
+**Para cada solución, seguir este orden:**
+
+1. **ANÁLISIS INDUSTRIAL** (15 min)
+   - ¿Cómo lo hacen las empresas reales?
+   - ¿Qué estándares industriales aplican?
+   - ¿Qué tecnologías usan los productos comerciales?
+
+2. **ARQUITECTURA PROFESIONAL** (30 min)
+   - Diseño escalable y mantenible
+   - Separación de responsabilidades
+   - Patrones de diseño empresariales
+
+3. **IMPLEMENTACIÓN INDUSTRIAL** (60+ min)
+   - Código de calidad profesional
+   - Testing automatizado
+   - Documentación completa
+   - Configuración por archivos
+
+4. **DEPLOYMENT PROFESIONAL** (30 min)
+   - systemd services
+   - Scripts de instalación
+   - Configuración de producción
+   - Monitoreo y logging
+
+**Si se menciona algo "hobbista":**
+- ✅ Explicar por qué NO es profesional
+- ✅ Mostrar la alternativa industrial
+- ✅ Explicar las diferencias técnicas
+- ✅ Guiar hacia la solución profesional
+
+### 🏭 TECNOLOGÍAS PROFESIONALES vs HOBBISTAS
+
+#### ✅ **PROFESIONAL (Usar siempre):**
+- **systemd** para gestión de servicios
+- **Bash scripts** para automatización
+- **Archivos de configuración** estándar (YAML, JSON)
+- **Logging estructurado** (journald, syslog)
+- **Testing automatizado** (pytest, bash test)
+- **CI/CD pipelines** (GitHub Actions, GitLab CI)
+- **Docker** (solo en sistemas potentes)
+- **systemd timers** para tareas programadas
+- **wpa_supplicant** para WiFi
+- **NetworkManager** para gestión de red
+
+#### ❌ **HOBBISTA (Evitar):**
+- **Cron jobs** (usar systemd timers)
+- **Scripts Python** para servicios del sistema
+- **Archivos de configuración** hardcodeados
+- **Print statements** para logging
+- **Testing manual** sin automatización
+- **Deployment manual** sin scripts
+- **Docker** en sistemas con poca memoria
+- **Código "rápido y sucio"**
+- **Soluciones temporales**
+
+#### 🔄 **CUANDO USAR PYTHON:**
+- ✅ **Aplicaciones de usuario** (tu software principal)
+- ✅ **APIs y servicios web** (FastAPI, Flask)
+- ✅ **Procesamiento de datos** (análisis, ML)
+- ✅ **Scripts de utilidad** (no críticos)
+- ❌ **Servicios del sistema** (usar bash + systemd)
+- ❌ **Gestión de red** (usar wpa_supplicant)
+- ❌ **Servicios críticos** (usar C/C++)
+
+### 📋 DESARROLLO POR FASES PROFESIONAL
+
+#### **Fase 1: PROTOTIPO (Solo para validar concepto)**
+- **Duración**: 1-2 días máximo
+- **Tecnología**: Python + scripts básicos
+- **Objetivo**: Validar que la idea funciona
+- **⚠️ IMPORTANTE**: Marcar claramente como "PROTOTIPO - NO PRODUCCIÓN"
+
+#### **Fase 2: DESARROLLO (Arquitectura profesional)**
+- **Duración**: 1-2 semanas
+- **Tecnología**: Arquitectura profesional + Python para lógica de negocio
+- **Objetivo**: Implementar la solución real
+- **Incluye**: Testing, documentación, configuración
+
+#### **Fase 3: PRODUCCIÓN (Sistema industrial)**
+- **Duración**: 1 semana
+- **Tecnología**: Bash + systemd + archivos del sistema
+- **Objetivo**: Sistema listo para producción
+- **Incluye**: Scripts de instalación, monitoreo, logging
+
+**REGLA ORO**: Si algo funciona en Fase 1, explicar por qué NO es profesional y guiar hacia Fase 3
+
 ## ⚠️ ROL DEL ASISTENTE: INSTRUCTOR/GUÍA - NO PROGRAMADOR
 
 ### METODOLOGÍA DE ENSEÑANZA OBLIGATORIA:

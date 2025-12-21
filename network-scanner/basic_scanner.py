@@ -48,7 +48,7 @@ def identify_device_type(mac):
     rpi_vendors = ["B8:27:EB", "DC:A6:32", "E4:5F:01"]
     
     # Unihiker vendors (agregar el MAC real de tu Unihiker)
-    unihiker_vendors = ["XX:XX:XX"]  # TODO: Cambiar por el real
+    unihiker_vendors = ["1E:FC:58"]  # TODO: Cambiar por el real
     
     # Otros vendors conocidos
     if mac_prefix in rpi_vendors:
